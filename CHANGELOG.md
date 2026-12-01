@@ -5,6 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.11.2] - 2026-12-01
+
+### Changed
+- Package installs skip any version published less than seven days ago (`bunfig.toml`), so a freshly hijacked release of a dependency cannot reach the build
+- The CI workflow only has read access to the repository and its GitHub Actions are pinned to exact commits
+- `bun run check` runs typecheck, tests and build in one command
+
 ## [0.11.1] - 2026-10-24
 
 ### Fixed

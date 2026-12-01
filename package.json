@@ -1,6 +1,6 @@
 {
   "name": "kestrel",
-  "version": "0.11.1",
+  "version": "0.11.2",
   "private": true,
   "packageManager": "bun@1.4.3",
   "engines": {
@@ -19,7 +19,8 @@
     "clean": "turbo run clean",
     "format": "prettier --write \"**/*.{ts,tsx,json,md,css}\"",
     "db:generate": "turbo run db:generate",
-    "db:migrate": "turbo run db:migrate"
+    "db:migrate": "turbo run db:migrate",
+    "check": "turbo run typecheck test build"
   },
   "devDependencies": {
     "prettier": "^3.6.2",
